@@ -241,18 +241,19 @@ omarchy-theme-install https://github.com/clement-rtfm/winter-coming
 ````
 
 
+### **Overunity**
 
+Dark field-notebook theme with tungsten amber, blue-green circuit detail, CCTV scanlines, and hand-drawn experimental visuals.
 
+Apercu:
+<img width="500" alt="Overunity tungsten coil" src="https://raw.githubusercontent.com/ariDev1/overunity/main/backgrounds/tungsten-coil.jpg" />
 
+**Repo : https://github.com/ariDev1/overunity**
 
-
-
-
-
-
-
-
-
+**Installation :**
+````bash
+omarchy theme install https://github.com/ariDev1/overunity
+````
 
 
 ## 🌕 Light Themes
